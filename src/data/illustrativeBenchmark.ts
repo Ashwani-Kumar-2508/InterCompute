@@ -1,0 +1,98 @@
+import type { PublicNetworkNode } from '../types';
+
+/**
+ * Illustrative reference values derived from GhostInTheMachine benchmark simulations
+ * (280 workflow runs across asymmetric residential links and churn profiles).
+ * Displayed ONLY when the user opts into the illustrative preview mode, never as live platform activity.
+ */
+export const ILLUSTRATIVE_BENCHMARK_METRICS = {
+  runsEvaluated: 280,
+  proposedMakespanSec: 112.3,
+  proposedGor: 0.891,
+  deltaRecoverySec: 5.32,
+  baselineRecoverySec: 28.72,
+};
+
+export const ILLUSTRATIVE_DEMO_NODES: PublicNetworkNode[] = [
+  {
+    id: 'sim_node_workstation_a',
+    displayName: 'Illustrative Workstation Node A',
+    deviceType: 'Desktop',
+    os: 'Ubuntu 24.04 LTS',
+    architecture: 'x86_64',
+    cpuModel: '8-Core Consumer Desktop CPU (Simulated)',
+    cpuCores: 8,
+    cpuThreads: 16,
+    ramTotalGb: 32,
+    ramAvailableGb: 24,
+    storageTotalGb: 512,
+    storageAvailableGb: 310,
+    gpuModel: 'Discrete CUDA GPU (Simulated)',
+    gpuVramGb: 8,
+    networkUploadMbps: 18,
+    networkDownloadMbps: 180,
+    availabilityStatus: 'active',
+    online: true,
+    verificationStatus: 'server_validated',
+    hasVerifiedSpecs: true,
+    region: 'Consented Demo Region',
+    lastHeartbeat: null,
+  },
+  {
+    id: 'sim_node_laptop_b',
+    displayName: 'Illustrative Laptop Node B',
+    deviceType: 'Laptop',
+    os: 'Windows 11',
+    architecture: 'x86_64',
+    cpuModel: '6-Core Mobile Processor (Simulated)',
+    cpuCores: 6,
+    cpuThreads: 12,
+    ramTotalGb: 16,
+    ramAvailableGb: 10.5,
+    storageTotalGb: 256,
+    storageAvailableGb: 110,
+    gpuModel: 'None',
+    gpuVramGb: 0,
+    networkUploadMbps: 10,
+    networkDownloadMbps: 100,
+    availabilityStatus: 'active',
+    online: true,
+    verificationStatus: 'agent_detected',
+    hasVerifiedSpecs: false,
+    region: null,
+    lastHeartbeat: null,
+  },
+  {
+    id: 'sim_node_edge_c',
+    displayName: 'Illustrative Edge Pi Node C',
+    deviceType: 'Raspberry Pi',
+    os: 'Debian ARM64',
+    architecture: 'arm64',
+    cpuModel: '4-Core ARM Cortex-A76 (Simulated)',
+    cpuCores: 4,
+    cpuThreads: 4,
+    ramTotalGb: 8,
+    ramAvailableGb: 6.2,
+    storageTotalGb: 128,
+    storageAvailableGb: 84,
+    gpuModel: 'None',
+    gpuVramGb: 0,
+    networkUploadMbps: 12,
+    networkDownloadMbps: 75,
+    availabilityStatus: 'paused',
+    online: false,
+    verificationStatus: 'pending',
+    hasVerifiedSpecs: false,
+    region: 'Consented Demo Region',
+    lastHeartbeat: null,
+  },
+];
+
+export const SIMULATED_TELEMETRY_SERIES = [
+  { label: '-25m', cpu: 22, ram: 44 },
+  { label: '-20m', cpu: 31, ram: 46 },
+  { label: '-15m', cpu: 48, ram: 52 },
+  { label: '-10m', cpu: 39, ram: 50 },
+  { label: '-5m', cpu: 27, ram: 47 },
+  { label: 'Now', cpu: 34, ram: 49 },
+];
